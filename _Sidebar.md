@@ -1,4 +1,4 @@
-[!Bootstrap](https://ng-bootstrap.github.io/img/logo.svg)
+![Bootstrap](https://ng-bootstrap.github.io/img/logo.svg)
   * [Home](./Home)
   * [Contributions](./Contributions)
     * [Code conventions](./Contributions%3A-Code-conventions)
