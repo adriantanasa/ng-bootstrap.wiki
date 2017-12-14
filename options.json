@@ -6,7 +6,12 @@
   },
   "rules": {
     "order": [
-      "Home.md"
+      "Home.md",
+      "Why-Bootstrap-4-only?.md",
+      "Contributions.md",
+      "Upstream-issues.md",
+      "What-qualifies-as-a-ng-bootstrap-directive-or--component?.md",
+      "Roadmap.md"
     ]
   },
   "separator": ":-",

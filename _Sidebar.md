@@ -1,12 +1,12 @@
   * [Home](./Home)
+  * [Why Bootstrap 4 only?](./Why-Bootstrap-4-only?)
   * [Contributions](./Contributions)
     * [Code conventions](./Contributions%3A-Code-conventions)
     * [How to get a PR merged fast?](./Contributions%3A-How-to-get-a-PR-merged-fast?)
     * [Release](./Contributions%3A-Release)
-  * [Roadmap](./Roadmap)
   * [Upstream issues](./Upstream-issues)
   * [What qualifies as a ng bootstrap directive or  component?](./What-qualifies-as-a-ng-bootstrap-directive-or--component?)
-  * [Why Bootstrap 4 only?](./Why-Bootstrap-4-only?)
+  * [Roadmap](./Roadmap)
 
 ![Bootstrap](https://ng-bootstrap.github.io/img/logo.svg)
 
